@@ -2,7 +2,7 @@
 
 ### Data Scientist / Data Analyst
 
-I am currently improving my skills in **R language**, **Docker**, **Linux** and **Cloud Computing**
+I am currently improving my skills in **Python language**, , **Linux** and **Cloud Computing**
 
 <div>
 
